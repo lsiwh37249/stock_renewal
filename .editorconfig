@@ -1,0 +1,12 @@
+# EditorConfig: 새 줄/들여쓰기 시 스페이스만 사용해 탭·스페이스 혼용 방지
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.py]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
